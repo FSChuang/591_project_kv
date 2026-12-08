@@ -1,0 +1,31 @@
+{
+  "article": 42,
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "sample_sizes": [256, 5000],
+  "pool_seed": 20261205,
+  "evaluation_seed": 20261125,
+  "seeds": {
+    "subsample": 20261205,
+    "question_generation": 20261206
+  },
+  "cells": [[1,6],[3,2],[4,1],[10,5],[15,4],[17,0],[18,3],[20,7],[26,6],[30,2],[32,1],[33,5]],
+  "capacities": [375,375,375,250,250,250,375,375,375,375,375,125],
+  "total_atoms": 3875,
+  "physical_bytes": 1999500,
+  "physical_payload_bytes": 1999500,
+  "paper_repeat_instruction": "Repeat the previous context.",
+  "paper_self_study_prompts": {
+    "3-question": "Write 3 questions that test understanding of different parts of the context.\nAnswer with just the 3 questions and options (do not say the correct answer), each one separated with 2 newlines.",
+    "summarize": "Summarize the main points of the context.",
+    "structure_json": "Structure the information in JSON form and include all important details like dates, times, names, and numerical values.",
+    "aggregate": "Aggregate all the key facts mentioned in the context."
+  },
+  "paper_templates": {
+    "three_questions": "Write 3 questions that test understanding of different parts of the context.\nAnswer with just the 3 questions and options (do not say the correct answer), each one separated with 2 newlines.",
+    "summary": "Summarize the main points of the context.",
+    "structure_json": "Structure the information in JSON form and include all important details like dates, times, names, and numerical values.",
+    "aggregate": "Aggregate all the key facts mentioned in the context."
+  },
+  "teacher_policy": "frozen full-cache teacher; not on-policy layerwise extraction",
+  "value_ridge_lambda_relative": 0.001
+}

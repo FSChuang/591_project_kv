@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "package": "b2_method_standalone",
+  "copy_policy": "byte-for-byte snapshot; originals are read-only and unchanged",
+  "large_payloads_included": false,
+  "files": [
+    {"copy": "code/b2_common.py", "source": "research_direction_review/d5_05_onpolicy_quality/code/b2_common.py", "sha256": "1927196a98b0772a21c558b7459443849762b1a8201bc88556f7234a909452cf"},
+    {"copy": "code/nabc_integration.py", "source": "research_direction_review/fast_sm_nabc_integration/code/nabc_integration.py", "sha256": "0fe021cc475facedbee0533078e6566e3bcfb0fbab78b088a2caad3b2e2be6cf"},
+    {"copy": "code/nabc_opt.py", "source": "research_direction_review/fast_sm_nabc_efficiency/code/nabc_opt.py", "sha256": "ac09fe3f63da886fa4677bfb39d91cbbbb4bb09d7ee4e46c1d5f415a1cd98a45"},
+    {"copy": "code/common.py", "source": "research_direction_review/fast_sm_nabc_efficiency/code/common.py", "sha256": "c0756fd99a797ad4f7715aa8fcdeb53934c4b1815c6b6a7031f5c78eff4b81cf"},
+    {"copy": "code/nabc.py", "source": "research_direction_review/fast_sm_normalized_bias_pilot/code/nabc.py", "sha256": "aa560986e8d6d44fc0419d5087e70e2d946c4f1e171dd58880186c28732d9b18"},
+    {"copy": "code/fast_sm_opt.py", "source": "research_direction_review/fast_sm_key_construction_improvement/trackA/code/fast_sm_opt.py", "sha256": "692940a79cfb7f2919520548ac68d04f03b96fc7f778d48e74dabc399c06aaf0"},
+    {"copy": "code/fast_sm_chunked.py", "source": "research_direction_review/fast_sm_overnight_development/trackC/code/fast_sm_chunked.py", "sha256": "690494400ec89b5a3321b7f24e1443b1604761b9c5470a5997144624b1d011d6"},
+    {"copy": "code/fast_sm_cen.py", "source": "research_direction_review/fast_softmax_centroid_integration/trackB/code/fast_sm_cen.py", "sha256": "1faa45de1e78b964e7f81fe3013259bfd3d014484f989656849516b56b9e0742"},
+    {"copy": "code/fast_cen.py", "source": "research_direction_review/centroid_improvement_sprint/trackA/code/fast_cen.py", "sha256": "349615f069eea9872d49f6aaa98d30a1ccd40dd7026a907bba4f24806878714b"},
+    {"copy": "code/softmax_key_algo.py", "source": "research_direction_review/centroid_improvement_sprint/trackB/code/softmax_key_algo.py", "sha256": "fc278847ea83a70d6cd2bb5772310eabd9100fb038732a09f6f575214f29500b"},
+    {"copy": "code/cen_algo.py", "source": "research_direction_review/kv_algorithm_tournament/official_validation/cen_algo.py", "sha256": "e6018e96c26ee633a731eda0d5c691904f1c61591d160ba2f83f0cd3a832426b"},
+    {"copy": "entrypoints/measure_b2_multitask5k.py", "source": "research_direction_review/rg_hjkv_v8_hspp/rc_bahc_r1_benchmark/code/measure_b2.py", "sha256": "34fb0c1383d659cbac9889bc673d5c055172847782046e84cf666ef3021b341f"},
+    {"copy": "entrypoints/build_b2_fullmodel.py", "source": "research_direction_review/rg_hjkv_v8_hspp/fullmodel_benchmark/code/build_b2_full.py", "sha256": "c96d76320eda763817ca43f1842c8e776ef3d138bfb4ddf3df0640fded466b91"},
+    {"copy": "entrypoints/build_b2_fullmodel_multi5k.py", "source": "research_direction_review/rg_hjkv_v8_hspp/bahc_independent_allocation_benchmark/code/build_full_b2_multi5k.py", "sha256": "e85d5c3adee64a6ec0b0b4ef1fc427ebe88d6a1811d8977ff34cae33d6c53651"},
+    {"copy": "config/dev_multitask5k.json", "source": "research_direction_review/rg_hjkv_v8_hspp/reference_query_scaling_benchmark/config.json", "sha256": "1e603f4c19ddfd04d3f4bb15e783f607757e4766fcf4e82d93fb9ac37b1a2e73"},
+    {"copy": "evidence/b2_timing.json", "source": "research_direction_review/rg_hjkv_v8_hspp/rc_bahc_r2_benchmark/results/b2_timing.json", "sha256": "6f6b7ce5e854f97c917dc1a02aaa81badfb5eac229114307b09802cc21b56d0c"},
+    {"copy": "evidence/table_J_matched_B2_timing.csv", "source": "research_direction_review/rg_hjkv_v8_hspp/rc_bahc_r2_benchmark/table_J_matched_B2_timing.csv", "sha256": "e2e9e5190f717a2d1c912ce7323667b9178e78e965fc054eafd5636aec3ccf05"}
+  ]
+}
